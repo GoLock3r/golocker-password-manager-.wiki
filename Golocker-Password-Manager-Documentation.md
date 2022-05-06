@@ -1,5 +1,5 @@
-* [About this project]()
-* [Installation]()
+* [About this project](#about-this-project)
+* [Installation](https://github.com/GoLock3r/golocker-password-manager-/wiki/Golocker-Password-Manager-Documentation#installation)
 * [Getting started]()
 * [Features & functionality]()
 
