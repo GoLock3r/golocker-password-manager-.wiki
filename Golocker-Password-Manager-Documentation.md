@@ -57,7 +57,7 @@ After following the above commands, Golocker should be running. To use Golocker,
 
 #### Creating a new user account
 
-Before you can begin using Golocker's features, you must first create an account. You can do so by navigating to
+Before you can begin using Golocker's features, you must first create an account.
 
 #### Logging in 
 
